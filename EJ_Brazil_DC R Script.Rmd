@@ -24,8 +24,8 @@ library(scales)
 
 ```{r}
 # Load Data 
-data_raw <- read.csv("/Users/linde/Downloads/EnviroSec Final Project Stuff/Rio CSV.csv")
-rio_shp <- st_read("/Users/linde/Downloads/EnviroSec Final Project Stuff/rio_munic_ACTUAL_projected.shp", quiet = T)
+data_raw <- read.csv("Rio CSV.csv")
+rio_shp <- st_read("rio_munic_ACTUAL_projected.shp", quiet = T)
 ```
 
 ```{r}
