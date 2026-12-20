@@ -1,5 +1,5 @@
 # Brazilian-Data-Centers-EJ
-For Environmental Security Analysis. Data on Brazilian data center locations + municipality-level demography, and code for analysis.
+For Environmental Security Analysis (Spring 2026). Data on Brazilian data center locations + municipality-level demography, and code for analysis.
 
 To Use: 
 1) Download the Rio CSV.
